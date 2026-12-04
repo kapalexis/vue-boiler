@@ -10,7 +10,7 @@
   "dependencies": {
     "daisyui": "^2.22.0",
     "pinia": "^2.0.16",
-    "vue": "^3.2.37",
+    "vue": "^3.5.47",
     "vue-router": "^4.1.2",
     "vue3-click-away": "^1.2.4"
   },
